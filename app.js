@@ -46,14 +46,14 @@ document.addEventListener('DOMContentLoaded', () => {
       const email = document.getElementById('formEmail').value.trim();
       const project = document.getElementById('formProject').value.trim();
 
-      // Premium WhatsApp message formatting with clear layout and emojis
-      const message = `🔥 *NUEVA SOLICITUD DE ESTRATEGIA DIGITAL* 🔥\n` +
+      // PyME-friendly WhatsApp message formatting
+      const message = `👋 *SOLICITUD DE ASESORÍA DIGITAL PARA PYME* 🇨🇱\n` +
                       `-----------------------------------------------\n\n` +
-                      `👤 *Nombre:* ${name}\n` +
-                      `📧 *Email:* ${email}\n` +
-                      `🚀 *Proyecto:* ${project}\n\n` +
+                      `👤 *Nombre / Negocio:* ${name}\n` +
+                      `📧 *Contacto:* ${email}\n` +
+                      `💼 *Sobre el Negocio:* ${project}\n\n` +
                       `-----------------------------------------------\n` +
-                      `¡Hola! Me gustaría coordinar una cotización y conocer la estrategia ideal de crecimiento en redes sociales para mi marca.`;
+                      `¡Hola equipo VEXO! Me gustaría recibir acompañamiento para crear la presencia digital de mi negocio (redes, Google Maps y web).`;
 
       const encodedMessage = encodeURIComponent(message);
       const whatsappUrl = `https://wa.me/56948991909?text=${encodedMessage}`;
