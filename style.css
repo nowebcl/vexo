@@ -397,7 +397,7 @@ body {
 
 @media (min-width: 1024px) {
   .hero-description-wrapper {
-    align-items: flex-start;
+    align-items: center;
   }
 }
 
@@ -408,6 +408,7 @@ body {
   max-width: 320px;
   line-height: 1.4;
   letter-spacing: -0.01em;
+  text-align: center;
 }
 
 @media (min-width: 768px) {
@@ -420,7 +421,7 @@ body {
 @media (min-width: 1024px) {
   .hero-description {
     font-size: 22px;
-    max-width: 340px;
+    max-width: 460px;
   }
 }
 
@@ -961,8 +962,9 @@ body {
 /* Pricing Grid & Cards */
 .pricing-grid {
   display: grid;
-  grid-template-cols: 1fr;
-  gap: 24px;
+  grid-template-columns: 1fr;
+  gap: 32px 24px;
+  padding-top: 14px;
 }
 
 @media (min-width: 768px) {
@@ -977,7 +979,7 @@ body {
   flex-direction: column;
   min-height: 520px;
   position: relative;
-  overflow: hidden;
+  overflow: visible;
 }
 
 @media (min-width: 1024px) {
@@ -987,25 +989,27 @@ body {
 }
 
 .price-card.recommended {
-  border-color: rgba(168, 169, 173, 0.25);
-  box-shadow: 0 0 40px rgba(168, 169, 173, 0.05);
+  border-color: rgba(168, 169, 173, 0.35);
+  box-shadow: 0 0 40px rgba(168, 169, 173, 0.08);
+  overflow: visible;
 }
 
 .recommended-badge {
   position: absolute;
-  top: -12px;
+  top: -14px;
   left: 50%;
   transform: translateX(-50%);
   background: var(--silver);
-  color: var(--text-dark);
-  font-size: 9px;
-  font-weight: 900;
+  color: #0b0c10;
+  font-size: 10px;
+  font-weight: 800;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  padding: 6px 20px;
+  padding: 6px 22px;
   border-radius: 100px;
-  z-index: 10;
-  box-shadow: 0 5px 15px rgba(168, 169, 173, 0.2);
+  z-index: 20;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6), 0 0 20px rgba(255, 255, 255, 0.2);
+  white-space: nowrap;
 }
 
 .card-top {
