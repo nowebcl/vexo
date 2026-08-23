@@ -345,7 +345,7 @@ body {
 }
 
 .hero-title {
-  font-size: 11vw;
+  font-size: 8vw;
   font-weight: 900;
   letter-spacing: -0.03em;
   color: var(--text-white);
@@ -353,7 +353,7 @@ body {
 
 .word-line {
   display: block;
-  line-height: 0.9;
+  line-height: 1;
 }
 
 .word-line.font-light {
@@ -372,19 +372,19 @@ body {
 
 @media (min-width: 768px) {
   .hero-title {
-    font-size: 8vw;
+    font-size: 5.5vw;
   }
 }
 
 @media (min-width: 1024px) {
   .hero-title {
-    font-size: 6.5vw;
+    font-size: 4.5vw;
   }
 }
 
 @media (min-width: 1440px) {
   .hero-title {
-    font-size: 120px;
+    font-size: 80px;
   }
 }
 
