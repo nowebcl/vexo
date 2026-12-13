@@ -1,375 +1,484 @@
 <!DOCTYPE html>
-<html lang="es" class="dark">
+<html lang="es">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>VEXO DIGITAL | Tu Primera Presencia Digital - Acompañamiento para PyMEs</title>
-  <meta name="description" content="Acompañamiento digital para emprendedores y pymes en Chile. Te ayudamos a crear tus redes sociales, Google Maps y tu primera página web paso a paso y sin complicaciones." />
-  
+  <title>VEXO DIGITAL | Manejo de Redes Sociales para PyMEs — $45.000 + IVA/mes</title>
+  <meta name="description" content="Tu negocio sigue, tus redes también. Manejo de Instagram y Facebook para pequeñas empresas en Chile por $45.000 + IVA al mes, sin contratos." />
+
   <!-- Favicon -->
   <link rel="icon" type="image/jpeg" href="assets/logo.jpeg" onerror="this.href='https://runwips.noweb.cl/wp-content/uploads/2026/02/freepik__imagen-de-perfil-solo-con-el-isotipo__89962-scaled.jpeg'" />
 
-  <!-- Google Fonts -->
+  <!-- Google Fonts: Plus Jakarta Sans (Clean geometric rounded sans matching brand identity) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;700;900&family=Syne:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css" />
 </head>
-<body class="font-outfit antialiased bg-obsidian text-white">
+<body>
 
-  <!-- Noise Overlay for premium texture -->
-  <div class="noise-overlay"></div>
+  <!-- Minimal Floating Top Header (Brand only, no CTA clutter) -->
+  <header class="topbar" id="topbar">
+    <div class="container topbar-inner">
+      <a href="#inicio" class="brand-logo" aria-label="VEXO DIGITAL Inicio">
+        <span class="brand-dot"></span>
+        <span>vexo<span class="brand-light">digital</span></span>
+      </a>
+    </div>
+  </header>
 
-  <!-- Floating WhatsApp Chat Button -->
-  <div class="whatsapp-floating" id="whatsappFloating">
-    <a href="https://wa.me/56948991909?text=Quiero%20cotizar%20sus%20servicios" target="_blank" rel="noopener noreferrer" class="whatsapp-btn-link" aria-label="Conversar por WhatsApp">
-      <div class="whatsapp-glow"></div>
-      <div class="whatsapp-icon-wrapper">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle">
-          <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path>
-        </svg>
+  <main>
+
+    <!-- SECTION 1: FULL-BLEED IMMERSIVE HERO (Reference 3 Identity) -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg-wrap" aria-hidden="true">
+        <img src="assets/hero-emprendedora.jpg?v=2" alt="" class="hero-bg-img" />
+        <div class="hero-scrim"></div>
       </div>
-      <div class="whatsapp-tooltip">
-        <span>Conversar ahora</span>
-      </div>
-    </a>
-  </div>
 
-  <main class="relative min-h-screen">
-    
-    <!-- Hero Section -->
-    <section class="hero-section" id="heroSection">
-      <div class="radial-glow"></div>
-      <canvas id="heroCanvas" class="hero-canvas"></canvas>
-      <div class="container hero-container">
-        <div class="hero-content reveal">
-          <span class="hero-tag">VEXO DIGITAL</span>
-          <div class="hero-title-wrapper">
-            <h1 class="hero-title font-outfit">
-              <span class="word-line">Transforma</span>
-              <span class="word-line font-light">tu negocio</span>
-              <span class="word-line silver-gradient">a lo digital.</span>
-            </h1>
-          </div>
-          <div class="hero-description-wrapper">
-            <p class="hero-description">Acompañamiento para pymes chilenas.</p>
-            <a href="https://wa.me/56948991909?text=Quiero%20cotizar%20sus%20servicios" target="_blank" rel="noopener noreferrer" class="btn-primary">EMPEZAR</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Identity Section (ADN Tecnológico) -->
-    <section class="identity-section">
-      <div class="container identity-container">
-        <div class="identity-header reveal">
-          <span class="section-tag">Tu Aliado Digital</span>
-          <h2 class="identity-title font-syne">IMPULSO <br/><span class="silver-gradient">PARA TU NEGOCIO.</span></h2>
-        </div>
-        <div class="identity-content reveal">
-          <p class="identity-lead">Sabemos que atender tu negocio en el día a día ya toma todo tu tiempo. En VEXO ayudamos a <span class="highlight-white">emprendedores y pymes de Chile</span> a tener su primera presencia en internet de forma guiada, sencilla y sin enredos técnicos.</p>
-          <p class="identity-body">Si nunca has usado redes sociales para vender, no tienes página web o tu negocio aún no aparece en Google Maps, nosotros nos encargamos de todo por ti. Te acompañamos paso a paso para que tus clientes te encuentren con facilidad y te contacten directo por WhatsApp.</p>
-          <div class="identity-stats">
-            <div class="stat-item">
-              <h4 class="stat-value font-syne">100%</h4>
-              <p class="stat-label">Acompañamiento Guiado</p>
-            </div>
-            <div class="stat-item">
-              <h4 class="stat-value font-syne">Chile</h4>
-              <p class="stat-label">Enfoque PyME Local</p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="vertical-divider"></div>
-    </section>
-
-    <!-- Services Bento Grid Section -->
-    <section class="services-section">
-      <div class="container">
-        <div class="services-header reveal">
-          <span class="section-tag">Cómo Te Ayudamos</span>
-          <h2 class="services-title font-syne">SOLUCIONES SIMPLES <span class="silver-gradient">PARA TU PYME.</span></h2>
-        </div>
-        
-        <div class="services-grid">
-          <!-- Tus Redes Listas (Large 2x2 card) -->
-          <div class="service-card card-large reveal">
-            <div class="card-icon-wrapper">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users-round">
-                <path d="M18 21a8 8 0 0 0-16 0"></path>
-                <circle cx="10" cy="8" r="5"></circle>
-                <path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"></path>
-              </svg>
-            </div>
-            <div class="card-info">
-              <h3 class="card-title font-syne">Tus Redes Sociales Listas y Profesionales</h3>
-              <p class="card-description">Creamos y configuramos desde cero tus páginas de Instagram y Facebook con el logo de tu marca y publicaciones iniciales listas. No tienes que preocuparte por diseñar ni redactar: te entregamos tus perfiles ordenados y listos para conectar con clientes.</p>
-            </div>
+      <div class="container hero-content-wrap">
+        <div class="hero-copy anim-reveal">
+          <!-- Animated Live Status Pill -->
+          <div class="live-pill">
+            <span class="live-dot"></span>
+            <span class="live-label">Redes siempre activas</span>
+            <span class="live-sep">·</span>
+            <span class="live-ticker" id="liveActivityTicker">Publicando en Instagram y Facebook...</span>
           </div>
 
-          <!-- Google Maps (1x1 card) -->
-          <div class="service-card card-small reveal">
-            <div class="card-icon-wrapper">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin">
-                <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
-                <circle cx="12" cy="10" r="3"></circle>
-              </svg>
-            </div>
-            <div class="card-info">
-              <h3 class="card-title">Aparece en Google Maps</h3>
-              <p class="card-description">Registramos y optimizamos tu negocio para que los vecinos de tu ciudad o comuna te encuentren al instante cuando busquen tus servicios o productos en Google.</p>
-            </div>
-          </div>
+          <h1 class="hero-title">
+            Tu negocio<br/>
+            sigue,<br/>
+            <span class="lilac-pill">tus redes</span><br/>
+            también.
+          </h1>
 
-          <!-- Contacto Directo WhatsApp (1x1 card) -->
-          <div class="service-card card-small reveal">
-            <div class="card-icon-wrapper">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle">
-                <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path>
-              </svg>
-            </div>
-            <div class="card-info">
-              <h3 class="card-title">Ventas Directas a WhatsApp</h3>
-              <p class="card-description">Conectamos todas tus redes y sitio web directo a tu WhatsApp, permitiendo que cualquier interesado te escriba en un toque para consultar y comprar.</p>
-            </div>
-          </div>
+          <!-- Hand-drawn lilac brushstroke underline -->
+          <svg class="brush-underline" viewBox="0 0 210 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 12.5C58 7.2 138 5.4 206 9.2" stroke="#C998E5" stroke-width="6.5" stroke-linecap="round"/>
+          </svg>
 
-          <!-- Tu Primera Web (2x1 card) -->
-          <div class="service-card card-medium reveal">
-            <div class="card-icon-wrapper-circle">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe">
-                <circle cx="12" cy="12" r="10"></circle>
-                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
-                <path d="M2 12h20"></path>
-              </svg>
-            </div>
-            <div class="card-info">
-              <h3 class="card-title">Tu Primera Página Web</h3>
-              <p class="card-description">Una página web moderna, rápida y que se ve perfecta en cualquier teléfono celular. Muestra con claridad qué haces, tus productos, horarios y botón directo a tu WhatsApp para atender consultas sin complicaciones técnicas.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Pricing and Services Section -->
-    <section class="pricing-section" id="planes">
-      <div class="pricing-glow-top"></div>
-      <div class="pricing-glow-bottom"></div>
-      
-      <div class="container relative-z">
-        <div class="pricing-header reveal">
-          <span class="section-tag">Inversión Transparente</span>
-          <h2 class="pricing-title font-syne">PLANES Y <span class="silver-gradient">ACOMPAÑAMIENTO.</span></h2>
-        </div>
-          
-        <!-- Unified Pricing Row -->
-        <div class="pricing-category-wrapper">
-          <div class="category-divider">
-            <div class="divider-line"></div>
-            <h3 class="category-title font-syne">Planes Diseñados Para Empezar Fácil <span class="subtitle-grey">(TODO INCLUIDO)</span></h3>
-            <div class="divider-line"></div>
-          </div>
-
-          <div class="pricing-grid">
-            <!-- Kit Presencia (Redes + Maps) -->
-            <div class="price-card glass reveal" data-plan="kit-presencia">
-              <div class="card-top">
-                <h4 class="plan-name">Kit Presencia (Redes + Maps)</h4>
-                <div class="plan-price-wrapper">
-                  <span class="plan-price font-syne">$34.990</span>
-                  <span class="plan-period">Pago único</span>
-                </div>
-              </div>
-              <div class="card-features">
-                <div class="feature-item">
-                  <span class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                  <p class="feature-text">Creación y configuración de perfiles (Instagram + Facebook)</p>
-                </div>
-                <div class="feature-item">
-                  <span class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                  <p class="feature-text">Creación de logo inicial con Inteligencia Artificial</p>
-                </div>
-                <div class="feature-item">
-                  <span class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                  <p class="feature-text">5 publicaciones iniciales diseñadas con texto y copy listo</p>
-                </div>
-                <div class="feature-item">
-                  <span class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                  <p class="feature-text">Creación y configuración de perfil en Google Maps</p>
-                </div>
-                <div class="feature-item">
-                  <span class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                  <p class="feature-text">Enlace directo a WhatsApp en los perfiles</p>
-                </div>
-              </div>
-              <a href="https://wa.me/56948991909?text=Hola!%20Me%20interesa%20el%20Kit%20Presencia%20(Redes%20%2B%20Maps)%20de%20%2434.990" target="_blank" rel="noopener noreferrer" class="btn-card">Contratar Plan</a>
-            </div>
-
-            <!-- Kit Total (Redes + Web + Maps) [Recomendado] -->
-            <div class="price-card glass-premium recommended reveal" data-plan="kit-total">
-              <div class="recommended-badge">Recomendado</div>
-              <div class="card-top">
-                <h4 class="plan-name silver-gradient">Kit Total (Redes + Web + Maps)</h4>
-                <div class="plan-price-wrapper">
-                  <span class="plan-price font-syne">$79.990</span>
-                  <span class="plan-period">Pago único</span>
-                </div>
-              </div>
-              <div class="card-features">
-                <div class="feature-item">
-                  <span class="check-icon active"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                  <p class="feature-text">Creación de perfiles (Instagram + Facebook) + Logo con IA</p>
-                </div>
-                <div class="feature-item">
-                  <span class="check-icon active"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                  <p class="feature-text">5 publicaciones iniciales listas para publicar</p>
-                </div>
-                <div class="feature-item">
-                  <span class="check-icon active"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                  <p class="feature-text">Creación y configuración de perfil en Google Maps</p>
-                </div>
-                <div class="feature-item">
-                  <span class="check-icon active"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                  <p class="feature-text">Página Web (Landing Page One-Page) rápida y adaptable a celulares</p>
-                </div>
-                <div class="feature-item">
-                  <span class="check-icon active"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                  <p class="feature-text">Botón de WhatsApp integrado para recibir clientes</p>
-                </div>
-              </div>
-              <a href="https://wa.me/56948991909?text=Hola!%20Me%20interesa%20el%20Kit%20Total%20(Redes%20%2B%20Web%20%2B%20Maps)%20de%20%2479.990" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">Contratar Plan</a>
-            </div>
-
-            <!-- Estrategia Mensual (Redes + Maps) -->
-            <div class="price-card glass reveal" data-plan="estrategia-mensual">
-              <div class="card-top">
-                <h4 class="plan-name">Estrategia Mensual (Redes + Maps)</h4>
-                <div class="plan-price-wrapper">
-                  <span class="plan-price font-syne">$29.990</span>
-                  <span class="plan-period">/mes</span>
-                </div>
-              </div>
-              <div class="card-features">
-                <div class="feature-item">
-                  <span class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                  <p class="feature-text">Gestión y publicaciones continuas en Redes Sociales (Instagram + Facebook)</p>
-                </div>
-                <div class="feature-item">
-                  <span class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                  <p class="feature-text">Mantenimiento, actualización y posicionamiento en Google Maps</p>
-                </div>
-                <div class="feature-item">
-                  <span class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                  <p class="feature-text">Creación de copys atractivos y diseño visual adaptado a tu marca</p>
-                </div>
-                <div class="feature-item">
-                  <span class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                  <p class="feature-text">Estrategia de interacción y atención para atraer nuevos clientes</p>
-                </div>
-                <div class="feature-item">
-                  <span class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                  <p class="feature-text">Soporte, asesoría continua y comunicación directa por WhatsApp</p>
-                </div>
-              </div>
-              <a href="https://wa.me/56948991909?text=Hola!%20Me%20interesa%20la%20Estrategia%20Mensual%20(Redes%20%2B%20Maps)%20de%20%2429.990%2Fmes" target="_blank" rel="noopener noreferrer" class="btn-card">Contratar Plan</a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Strategic Alliance (Partnership) Section -->
-    <section class="partnership-section">
-      <div class="container max-w-5xl text-center space-y-12">
-        <div class="partnership-header reveal">
-          <span class="section-tag">Respaldo y Confianza</span>
-          <h2 class="partnership-title font-syne">RESPALDO <span class="silver-gradient">DIGITAL.</span></h2>
-        </div>
-        
-        <div class="partnership-card glass-premium reveal">
-          <div class="partnership-logos">
-            <span class="logo-vexo">VEXO DIGITAL</span>
-            <div class="logo-divider"></div>
-            <span class="logo-noweb">NOWEB LABS</span>
-          </div>
-          <p class="partnership-description">
-            En alianza estratégica con <span class="highlight-white">Noweb Labs</span>, ponemos al alcance de emprendedores y pymes de <span class="highlight-white">Puerto Montt y todo Chile</span> un servicio humano, accesible y con soporte real para que nunca te sientas solo en el mundo digital.
+          <p class="hero-subtitle">
+            Nos encargamos de la gestión de tu Instagram y Facebook por <strong>$45.000 + IVA/mes</strong> para que tú puedas dedicarte a lo que más te gusta.
           </p>
-          <div class="partnership-glow"></div>
+
+          <div class="hero-actions">
+            <a href="https://wa.me/56948991909?text=Hola%20VEXO!%20Quiero%20activar%20el%20Plan%20de%20Manejo%20de%20Redes%20de%20%2445.000%20%2B%20IVA%20para%20mi%20pyme." target="_blank" rel="noopener noreferrer" class="btn-lilac-primary">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg>
+              <span>Activar plan por $45.000 + IVA</span>
+            </a>
+            <a href="#plan" class="btn-hero-ghost">Ver qué incluye ↓</a>
+          </div>
+
+          <div class="hero-trust">
+            <span>Sin contratos</span>
+            <span>·</span>
+            <span>Factura electrónica</span>
+            <span>·</span>
+            <span>Inicio en 48 hrs</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Form Section -->
-    <section class="contact-section">
-      <div class="container contact-container">
-        <div class="contact-text reveal">
-          <h2 class="contact-title font-syne">DA EL PRIMER PASO, <br/><span class="silver-gradient">NOSOTROS TE GUIAMOS.</span></h2>
-          <p class="contact-subtitle">No necesitas saber de diseño ni tener experiencia en internet. Cuéntanos qué vende tu negocio y te ayudaremos a armar tu primera presencia digital paso a paso.</p>
+    <!-- SECTION 2: VITRINA DIGITAL EN CIRUELA OSCURO (Reference 2 Identity) -->
+    <section class="vitrina-section" id="vitrina">
+      <div class="container vitrina-grid">
+        <!-- Left: Tilted Realistic Phone Mockup with Real Nano Banana Photos -->
+        <div class="vitrina-phone-stage anim-reveal" id="phoneStage">
+          <div class="tilted-phone" id="tiltedPhone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="ig-status-bar">
+                <span>11:24</span>
+                <div class="ig-signals">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+
+              <div class="ig-header-row">
+                <span class="ig-back">←</span>
+                <strong class="ig-handle">tumarca</strong>
+                <span class="ig-dots">•••</span>
+              </div>
+
+              <!-- 3 Blush Story Highlights matching Reference 2 -->
+              <div class="ig-highlights">
+                <div class="ig-hl-item">
+                  <div class="ig-hl-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                  </div>
+                  <span>Productos</span>
+                </div>
+                <div class="ig-hl-item">
+                  <div class="ig-hl-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+                  </div>
+                  <span>Proceso</span>
+                </div>
+                <div class="ig-hl-item">
+                  <div class="ig-hl-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                  </div>
+                  <span>Clientes</span>
+                </div>
+              </div>
+
+              <!-- 2x2 Real Nano Banana Product Photos Grid -->
+              <div class="ig-photo-grid" id="igPhotoGrid">
+                <div class="ig-photo-tile is-active">
+                  <img src="assets/vitrina-ceramica.jpg" alt="Ejemplo de publicación de cerámica artesanal" loading="lazy" />
+                </div>
+                <div class="ig-photo-tile">
+                  <img src="assets/vitrina-cafe.jpg" alt="Ejemplo de publicación de café y pastelería" loading="lazy" />
+                </div>
+                <div class="ig-photo-tile">
+                  <img src="assets/vitrina-empaque.jpg" alt="Ejemplo de publicación de empaque artesanal" loading="lazy" />
+                </div>
+                <div class="ig-photo-tile">
+                  <img src="assets/vitrina-vela.jpg" alt="Ejemplo de publicación de producto local" loading="lazy" />
+                </div>
+              </div>
+
+              <!-- IG Bottom Tab Bar -->
+              <div class="ig-tabbar" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="18" height="18" x="3" y="3" rx="4"/><path d="M12 8v8M8 12h8"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Animated Floating WhatsApp Notification -->
+          <div class="vitrina-toast" id="liveToastCard">
+            <span class="toast-dot"></span>
+            <div>
+              <strong>Consulta recibida en WhatsApp</strong>
+              <p id="liveWaMessage">"Hola! Vi su publicación en Instagram, ¿tienen disponible hoy?"</p>
+            </div>
+          </div>
         </div>
-        
-        <div class="contact-form-wrapper glass-premium reveal">
-          <form class="contact-form" id="contactForm">
-            <div class="form-group">
-              <label for="formName" class="form-label">Tu Nombre o Nombre de tu Negocio</label>
-              <input type="text" id="formName" name="name" required placeholder="Ej: Juan Pérez / Panadería El Sol" class="form-input" />
+
+        <!-- Right Copy -->
+        <div class="vitrina-copy anim-reveal" data-delay="120">
+          <h2 class="vitrina-title">
+            Tu marca merece una buena vitrina digital.
+          </h2>
+          <svg class="brush-underline" viewBox="0 0 210 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 12.5C58 7.2 138 5.4 206 9.2" stroke="#C998E5" stroke-width="6.5" stroke-linecap="round"/>
+          </svg>
+
+          <p class="vitrina-desc">
+            Hoy tus clientes revisan Instagram y Facebook antes de decidir si te escriben o compran. Transformamos tu perfil en una vitrina ordenada, cálida y conectada directo a tu WhatsApp.
+          </p>
+
+          <div class="vitrina-pills">
+            <span>Instagram</span>
+            <span>Facebook</span>
+            <span>Conexión a WhatsApp</span>
+            <span>PyMEs de Chile</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ASÍ TRABAJAMOS CONTIGO (Reference 1 Identity — Cream Flatlay + Vertical Lilac Timeline) -->
+    <section class="process-section" id="proceso">
+      <div class="process-bg-wrap" aria-hidden="true">
+        <img src="assets/proceso-escritorio.jpg" alt="" class="process-bg-img" loading="lazy" />
+        <div class="process-bg-fade"></div>
+      </div>
+
+      <div class="container process-inner">
+        <div class="process-content anim-reveal">
+          <h2 class="process-title">
+            Así trabajamos<br/>
+            <span class="lilac-pill">contigo.</span>
+          </h2>
+
+          <div class="lilac-timeline" id="lilacTimeline">
+            <div class="timeline-line" aria-hidden="true"></div>
+
+            <div class="timeline-step is-active" data-step="0">
+              <span class="timeline-node" aria-hidden="true"></span>
+              <div class="timeline-icon-box">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/></svg>
+              </div>
+              <div class="timeline-text">
+                <h3>Conocemos tu negocio</h3>
+                <p>Nos cuentas por WhatsApp qué vendes y nos mandas fotos simples desde tu celular.</p>
+              </div>
             </div>
-            <div class="form-group">
-              <label for="formEmail" class="form-label">Email o Teléfono</label>
-              <input type="text" id="formEmail" name="email" required placeholder="tu@email.com o +56 9..." class="form-input" />
+
+            <div class="timeline-step" data-step="1">
+              <span class="timeline-node" aria-hidden="true"></span>
+              <div class="timeline-icon-box">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/></svg>
+              </div>
+              <div class="timeline-text">
+                <h3>Planificamos el contenido</h3>
+                <p>Armamos tu calendario mensual con 30 publicaciones, 10 historias y 1 reel pensados para tu rubro.</p>
+              </div>
             </div>
-            <div class="form-group">
-              <label for="formProject" class="form-label">¿De qué se trata tu negocio?</label>
-              <textarea id="formProject" name="project" required placeholder="Cuéntanos brevemente qué productos o servicios ofreces y qué te gustaría lograr..." rows="4" class="form-textarea"></textarea>
+
+            <div class="timeline-step" data-step="2">
+              <span class="timeline-node" aria-hidden="true"></span>
+              <div class="timeline-icon-box">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+              </div>
+              <div class="timeline-text">
+                <h3>Diseñamos y creamos</h3>
+                <p>Creamos cada imagen y texto con llamado directo a tu WhatsApp y te lo enviamos para aprobar.</p>
+              </div>
             </div>
-            <button type="submit" class="btn-submit">Pedir Asesoría por WhatsApp</button>
+
+            <div class="timeline-step" data-step="3">
+              <span class="timeline-node" aria-hidden="true"></span>
+              <div class="timeline-icon-box">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              </div>
+              <div class="timeline-text">
+                <h3>Publicamos y gestionamos</h3>
+                <p>Programamos todo el mes en Instagram y Facebook para que tu negocio se vea siempre activo.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: DEJA DE PERDER CLIENTES (Contraste cálido y limpio) -->
+    <section class="cream-section" id="por-que">
+      <div class="container">
+        <div class="section-head anim-reveal">
+          <h2 class="section-title">Deja de perder clientes por tener tus <span class="lilac-pill-sm">redes abandonadas.</span></h2>
+          <p class="section-desc">Sabemos que atender tu negocio ya ocupa todo tu día. Por eso creamos un acompañamiento simple, cercano y pagable.</p>
+        </div>
+
+        <div class="compare-grid anim-reveal" data-delay="100">
+          <div class="compare-card compare-old">
+            <span class="compare-tag">Lo que pasa hoy</span>
+            <h3>Hacerlo solo o pagar agencias caras</h3>
+            <ul class="compare-list">
+              <li><span class="c-mark">—</span><span>Publicas solo cuando te sobra un rato y tus redes pasan semanas quietas.</span></li>
+              <li><span class="c-mark">—</span><span>Pierdes horas intentando diseñar en el celular sin quedar conforme.</span></li>
+              <li><span class="c-mark">—</span><span>Quien revisa tu Instagram cree que el negocio está cerrado.</span></li>
+              <li><span class="c-mark">—</span><span>Agencias tradicionales de $250.000+ al mes con contratos largos.</span></li>
+            </ul>
+          </div>
+
+          <div class="compare-card compare-new">
+            <span class="compare-tag compare-tag-lilac">Con Plan PyME VEXO</span>
+            <h3>Tu negocio activo todas las semanas por $45.000 + IVA</h3>
+            <ul class="compare-list">
+              <li><span class="c-check">✓</span><span><strong>Publicaciones constantes</strong> en Instagram y Facebook sin quitarte tiempo.</span></li>
+              <li><span class="c-check">✓</span><span><strong>Diseños cuidados y cercanos</strong> pensados para que te escriban al WhatsApp.</span></li>
+              <li><span class="c-check">✓</span><span><strong>Cero enredos técnicos:</strong> nos mandas fotos simples y apruebas por WhatsApp.</span></li>
+              <li><span class="c-check">✓</span><span><strong>Mes a mes, sin amarres:</strong> factura electrónica y libertad para pausar.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: UN SOLO PLAN ($45.000 + IVA/MES) EN CIRUELA OSCURO -->
+    <section class="plum-section" id="plan">
+      <div class="container">
+        <div class="section-head section-head-light anim-reveal">
+          <h2 class="section-title">Un solo plan claro. <span class="lilac-pill-sm">Sin letra chica.</span></h2>
+          <p class="section-desc">Sin paquetes confusos ni cobros ocultos. Sabes exactamente qué recibes cada mes desde el primer día.</p>
+        </div>
+
+        <div class="pricing-layout anim-reveal" data-delay="100">
+          <!-- Main Plan Card -->
+          <div class="offer-card">
+            <div class="offer-header">
+              <div>
+                <span class="offer-pill">Plan Único PyME · Mensual</span>
+                <h3 class="offer-title">Manejo de Redes Sociales</h3>
+              </div>
+              <div class="offer-price-wrap">
+                <div class="offer-price-row">
+                  <span class="offer-price">$45.000</span>
+                  <span class="offer-iva">+ IVA / mes</span>
+                </div>
+                <span class="offer-total">$53.550 total con factura electrónica</span>
+              </div>
+            </div>
+
+            <div class="offer-list">
+              <div class="offer-item">
+                <span class="o-check">✓</span>
+                <div><strong>30 publicaciones mensuales</strong> diseñadas para Instagram y Facebook (presencia diaria).</div>
+              </div>
+              <div class="offer-item">
+                <span class="o-check">✓</span>
+                <div><strong>10 historias mensuales</strong> para ofertas, horarios, precios y novedades.</div>
+              </div>
+              <div class="offer-item">
+                <span class="o-check">✓</span>
+                <div><strong>1 reel mensual</strong> editado en formato dinámico para atraer nuevos clientes.</div>
+              </div>
+              <div class="offer-item">
+                <span class="o-check">✓</span>
+                <div><strong>Textos pensados para vender</strong> con llamado directo a tu WhatsApp.</div>
+              </div>
+              <div class="offer-item">
+                <span class="o-check">✓</span>
+                <div><strong>Programación mensual completa</strong> (tú revisas y apruebas antes de publicar).</div>
+              </div>
+              <div class="offer-item">
+                <span class="o-check">✓</span>
+                <div><strong>Optimización de perfil y soporte por WhatsApp</strong> con personas reales en Chile.</div>
+              </div>
+            </div>
+
+            <a href="https://wa.me/56948991909?text=Hola%20VEXO!%20Quiero%20activar%20el%20Plan%20%C3%9Anico%20de%20Manejo%20de%20Redes%20(%2445.000%20%2B%20IVA%2Fmes)." target="_blank" rel="noopener noreferrer" class="btn-lilac-primary btn-full">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg>
+              <span>Activar plan por $45.000 + IVA</span>
+            </a>
+            <p class="offer-note">Sin contratos de permanencia · Pausas o cancelas mes a mes</p>
+          </div>
+
+          <!-- Transparency Side Card -->
+          <aside class="transparency-card">
+            <div class="trans-block">
+              <h4>¿Para quién es ideal?</h4>
+              <p>Almacenes, panaderías, cafeterías, peluquerías, talleres, tiendas de barrio y emprendedores que recién comienzan y quieren verse profesionales sin gastar de más.</p>
+            </div>
+
+            <div class="trans-divider"></div>
+
+            <div class="trans-block">
+              <h4>Transparencia: qué NO incluye</h4>
+              <ul class="trans-list">
+                <li>No incluye saldo de anuncios pagados (Meta Ads). Si luego quieres pautar, te orientamos.</li>
+                <li>No incluye visita presencial a grabar; trabajamos con fotos simples tomadas con tu celular.</li>
+                <li>No incluye responder mensajes privados 24/7 (tus clientes te escriben directo a tu WhatsApp).</li>
+              </ul>
+            </div>
+
+            <div class="trans-footer">
+              <strong>VEXO DIGITAL × NOWEB LABS</strong>
+              <span>Acompañamiento cercano para PyMEs en Chile</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: FAQ + CIERRE RÁPIDO A WHATSAPP -->
+    <section class="cream-section" id="contacto">
+      <div class="container faq-contact-grid">
+        <div class="faq-col anim-reveal">
+          <h2 class="faq-title">Preguntas <span class="lilac-pill-sm">frecuentes.</span></h2>
+
+          <div class="faq-list" id="faqList">
+            <div class="faq-item is-open">
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span>¿Qué pasa si no tengo fotos profesionales ni logo?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>No te preocupes. Te guiamos en 2 minutos para sacar fotos simples con tu celular y nosotros las transformamos en publicaciones limpias y atractivas para tu negocio.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>¿Debo firmar contrato por varios meses?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Nunca. El plan es mes a mes ($45.000 + IVA). Si un mes decides pausar o cancelar, nos avisas por WhatsApp y listo, sin multas ni amarres.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>¿Entregan factura electrónica?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Sí, emitimos factura electrónica oficial todos los meses por $45.000 + IVA ($53.550 total).</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>¿Cuánto demoran en empezar?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Una vez que conversamos por WhatsApp y nos cuentas de tu negocio, en 48 horas hábiles ya tienes tus primeras propuestas listas para aprobar.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick 2-field WhatsApp Card -->
+        <div class="close-card anim-reveal" data-delay="120">
+          <span class="offer-pill">Empieza hoy en 2 minutos</span>
+          <h3>Activa tus redes por $45.000 + IVA</h3>
+          <p class="close-sub">Completa estos 2 datos y te abrimos WhatsApp directo con tu solicitud lista.</p>
+
+          <form class="quick-form" id="contactForm">
+            <div class="form-field">
+              <label for="formName">Tu Nombre o Nombre de tu Negocio</label>
+              <input type="text" id="formName" name="name" required placeholder="Ej: Panadería El Sol" />
+            </div>
+            <div class="form-field">
+              <label for="formProject">¿Qué vende tu negocio? (Rubro)</label>
+              <input type="text" id="formProject" name="project" required placeholder="Ej: Panadería, taller, peluquería, almacén..." />
+            </div>
+            <button type="submit" class="btn-plum-primary btn-full">
+              <span>Activar plan por $45.000 + IVA</span>
+            </button>
           </form>
+
+          <div class="close-or"><span>o escríbenos directo</span></div>
+          <a href="https://wa.me/56948991909?text=Hola%20VEXO!%20Quiero%20activar%20el%20Plan%20de%20Manejo%20de%20Redes%20de%20%2445.000%20%2B%20IVA%20para%20mi%20pyme." target="_blank" rel="noopener noreferrer" class="btn-wa-outline">
+            WhatsApp Directo · +56 9 4899 1909
+          </a>
         </div>
       </div>
     </section>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-      <div class="container footer-container">
-        <div class="footer-main">
-          <div class="footer-brand">
-            <h2 class="footer-brand-title font-syne silver-gradient">VEXO DIGITAL</h2>
-            <p class="footer-brand-desc">Acompañamiento digital cercano para pymes y emprendedores en Chile. Creamos tus redes sociales, te ubicamos en Google Maps y lanzamos tu primera web para que tu negocio crezca con confianza.</p>
-          </div>
-          
-          <div class="footer-links-grid">
-            <div class="footer-links-col">
-              <span class="links-title">Contacto</span>
-              <a href="https://wa.me/56948991909?text=Hola,%20me%20gustaria%20recibir%20asesoria%20para%20mi%20pyme" target="_blank" rel="noopener noreferrer" class="footer-link">WhatsApp Directo</a>
-              <a href="https://wa.me/56948991909?text=Hola,%20me%20gustaria%20recibir%20asesoria%20para%20mi%20pyme" target="_blank" rel="noopener noreferrer" class="footer-link">+56 9 4899 1909</a>
-            </div>
-            <div class="footer-links-col">
-              <span class="links-title">Social</span>
-              <a href="#" class="footer-link">Instagram</a>
-              <a href="#" class="footer-link">Facebook</a>
-              <a href="#" class="footer-link">WhatsApp</a>
-            </div>
-          </div>
-        </div>
-        
-        <div class="footer-bottom">
-          <span class="copyright">© 2026 VEXO DIGITAL. TODOS LOS DERECHOS RESERVADOS.</span>
-          <div class="bottom-links">
-            <a href="#" class="bottom-link">Política de Privacidad</a>
-            <a href="#" class="bottom-link">Términos de Servicio</a>
-          </div>
-        </div>
-      </div>
-    </footer>
 
   </main>
 
-  <!-- JavaScript Script -->
+  <!-- Deep Plum Minimal Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>vexo digital</strong> × NOWEB LABS · Manejo de Redes Sociales para PyMEs en Chile.
+      </div>
+      <div class="footer-right">
+        <a href="https://wa.me/56948991909?text=Hola%20VEXO!%20Tengo%20una%20consulta%20sobre%20el%20plan%20de%20%2445.000%20%2B%20IVA." target="_blank" rel="noopener noreferrer">+56 9 4899 1909</a>
+        <span>© 2026 VEXO DIGITAL</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom CTA Bar -->
+  <div class="mobile-sticky-cta" id="mobileStickyCta">
+    <div class="sticky-price-info">
+      <strong>$45.000 + IVA</strong>
+      <span>Plan Único / mes</span>
+    </div>
+    <a href="https://wa.me/56948991909?text=Hola%20VEXO!%20Quiero%20activar%20el%20Plan%20de%20Manejo%20de%20Redes%20de%20%2445.000%20%2B%20IVA%20para%20mi%20pyme." target="_blank" rel="noopener noreferrer" class="btn-sticky-lilac">
+      Activar plan
+    </a>
+  </div>
+
+  <!-- Desktop Floating WhatsApp FAB -->
+  <a href="https://wa.me/56948991909?text=Hola%20VEXO!%20Quiero%20activar%20el%20Plan%20de%20Manejo%20de%20Redes%20de%20%2445.000%20%2B%20IVA%20para%20mi%20pyme." target="_blank" rel="noopener noreferrer" class="desktop-wa-fab" aria-label="Conversar por WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg>
+    <span>WhatsApp</span>
+  </a>
+
   <script src="app.js"></script>
 </body>
 </html>

@@ -1,265 +1,159 @@
 document.addEventListener('DOMContentLoaded', () => {
 
-
-  // --- INTERSECTION OBSERVER FOR SCROLL REVEALS ---
-  const revealElements = document.querySelectorAll('.reveal');
-
-  const revealObserver = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('reveal-visible');
-        observer.unobserve(entry.target); // Animate once
-      }
-    });
-  }, {
-    threshold: 0.15, // Trigger when 15% of the element is visible
-    rootMargin: '0px 0px -50px 0px' // Offset trigger point slightly
-  });
-
-  revealElements.forEach(el => {
-    revealObserver.observe(el);
-  });
-
-
-  // --- FLOATING WHATSAPP BUTTON SCROLL REVEAL ---
-  const whatsappFloating = document.getElementById('whatsappFloating');
-
-  if (whatsappFloating) {
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 300) {
-        whatsappFloating.classList.add('visible');
-      } else {
-        whatsappFloating.classList.remove('visible');
-      }
-    });
+  // --- 1. TOPBAR SCROLL FROST ---
+  const topbar = document.getElementById('topbar');
+  if (topbar) {
+    const onScroll = () => {
+      topbar.classList.toggle('is-scrolled', window.scrollY > 40);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
   }
 
+  // --- 2. SCROLL-TRIGGERED EDITORIAL REVEALS ---
+  const revealEls = Array.from(document.querySelectorAll('.anim-reveal'));
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        const delay = Number(entry.target.dataset.delay || 0);
+        setTimeout(() => {
+          entry.target.classList.add('is-visible');
+        }, delay);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
 
-  // --- CONTACT FORM WHATSAPP SUBMISSION ---
+  revealEls.forEach((el) => revealObserver.observe(el));
+
+  // --- 3. LIVE ANIMATED "REDES SIEMPRE ACTIVAS" TICKER ---
+  const tickerEl = document.getElementById('liveActivityTicker');
+  if (tickerEl) {
+    const activities = [
+      'Publicando en Instagram y Facebook...',
+      'Historia programada para hoy ✓',
+      'Botón directo a WhatsApp activo',
+      '30 posts, 10 historias y 1 reel al mes'
+    ];
+    let idx = 0;
+    setInterval(() => {
+      tickerEl.classList.add('is-swapping');
+      setTimeout(() => {
+        idx = (idx + 1) % activities.length;
+        tickerEl.textContent = activities[idx];
+        tickerEl.classList.remove('is-swapping');
+      }, 320);
+    }, 2800);
+  }
+
+  // --- 4. LIVE PHOTO SPOTLIGHT INSIDE TILTED IPHONE ---
+  const photoTiles = Array.from(document.querySelectorAll('#igPhotoGrid .ig-photo-tile'));
+  if (photoTiles.length) {
+    let tileIdx = 0;
+    setInterval(() => {
+      photoTiles.forEach((t) => t.classList.remove('is-active'));
+      tileIdx = (tileIdx + 1) % photoTiles.length;
+      photoTiles[tileIdx].classList.add('is-active');
+    }, 2400);
+  }
+
+  // --- 5. LIVE WHATSAPP INCOMING MESSAGE TOAST ---
+  const waMsgEl = document.getElementById('liveWaMessage');
+  const waToast = document.getElementById('liveToastCard');
+  if (waMsgEl && waToast) {
+    const messages = [
+      '"Hola! Vi su publicación en Instagram, ¿tienen disponible hoy?"',
+      '"Hola, ¿a qué hora abren mañana? Los vi en Facebook."',
+      '"Me interesa cotizar, toqué el link de WhatsApp en su perfil."'
+    ];
+    let msgIdx = 0;
+    setInterval(() => {
+      waToast.classList.add('is-swapping');
+      setTimeout(() => {
+        msgIdx = (msgIdx + 1) % messages.length;
+        waMsgEl.textContent = messages[msgIdx];
+        waToast.classList.remove('is-swapping');
+      }, 340);
+    }, 4200);
+  }
+
+  // --- 6. INTERACTIVE VERTICAL LILAC TIMELINE ---
+  const timelineSteps = Array.from(document.querySelectorAll('#lilacTimeline .timeline-step'));
+  if (timelineSteps.length) {
+    let activeStep = 0;
+    let userPaused = false;
+
+    const setStep = (idx) => {
+      timelineSteps.forEach((step, i) => {
+        step.classList.toggle('is-active', i === idx);
+      });
+      activeStep = idx;
+    };
+
+    timelineSteps.forEach((step, i) => {
+      step.addEventListener('mouseenter', () => {
+        userPaused = true;
+        setStep(i);
+      });
+      step.addEventListener('click', () => {
+        userPaused = true;
+        setStep(i);
+      });
+    });
+
+    const timelineEl = document.getElementById('lilacTimeline');
+    if (timelineEl) {
+      timelineEl.addEventListener('mouseleave', () => {
+        userPaused = false;
+      });
+    }
+
+    setInterval(() => {
+      if (!userPaused) {
+        setStep((activeStep + 1) % timelineSteps.length);
+      }
+    }, 2600);
+  }
+
+  // --- 7. FAQ ACCORDION ---
+  const faqItems = Array.from(document.querySelectorAll('.faq-item'));
+  faqItems.forEach((item) => {
+    const trigger = item.querySelector('.faq-trigger');
+    if (!trigger) return;
+
+    trigger.addEventListener('click', () => {
+      const willOpen = !item.classList.contains('is-open');
+      faqItems.forEach((other) => {
+        other.classList.remove('is-open');
+        const otherBtn = other.querySelector('.faq-trigger');
+        if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+      });
+
+      if (willOpen) {
+        item.classList.add('is-open');
+        trigger.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  // --- 8. QUICK 2-FIELD WHATSAPP FORM ---
   const contactForm = document.getElementById('contactForm');
-
   if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
 
-      const name = document.getElementById('formName').value.trim();
-      const email = document.getElementById('formEmail').value.trim();
-      const project = document.getElementById('formProject').value.trim();
+      const name = (document.getElementById('formName')?.value || '').trim();
+      const project = (document.getElementById('formProject')?.value || '').trim();
 
-      // PyME-friendly WhatsApp message formatting
-      const message = `👋 *SOLICITUD DE ASESORÍA DIGITAL PARA PYME* 🇨🇱\n` +
-                      `-----------------------------------------------\n\n` +
-                      `👤 *Nombre / Negocio:* ${name}\n` +
-                      `📧 *Contacto:* ${email}\n` +
-                      `💼 *Sobre el Negocio:* ${project}\n\n` +
-                      `-----------------------------------------------\n` +
-                      `¡Hola equipo VEXO! Me gustaría recibir acompañamiento para crear la presencia digital de mi negocio (redes, Google Maps y web).`;
+      const message = `Hola equipo VEXO! Quiero activar el Plan de Manejo de Redes de $45.000 + IVA/mes.\n\n` +
+                      `Nombre / Negocio: ${name}\n` +
+                      `Rubro: ${project}`;
 
       const encodedMessage = encodeURIComponent(message);
       const whatsappUrl = `https://wa.me/56948991909?text=${encodedMessage}`;
 
-      // Open in new tab/window
       window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
     });
   }
-
-  // --- BACKGROUND 3D CONCENTRIC PARTICLE ORBITS (Antigravity Rings Effect) ---
-  const initHeroParticles = () => {
-    const canvas = document.getElementById('heroCanvas');
-    const heroSection = document.getElementById('heroSection');
-    if (!canvas || !heroSection) return;
-
-    const ctx = canvas.getContext('2d');
-    let particles = [];
-    let animationFrameId;
-    let time = 0;
-
-    const mouse = {
-      x: null,
-      y: null,
-      active: false,
-      radius: 220 // Gravity well warp radius
-    };
-
-    // Resize canvas and update centers
-    let centerX = canvas.width / 2;
-    let centerY = canvas.height / 2;
-
-    const resizeCanvas = () => {
-      canvas.width = heroSection.offsetWidth;
-      canvas.height = heroSection.offsetHeight;
-      centerX = canvas.width / 2;
-      centerY = canvas.height / 2;
-      initParticles();
-    };
-
-    // Particle class for 3D concentric orbits
-    class Particle {
-      constructor(angle, ringIndex, totalRings) {
-        this.angle = angle;
-        this.ringIndex = ringIndex;
-        
-        // Concentric base radii: inner (120px), middle (210px), outer (310px)
-        const baseRadii = [120, 210, 310];
-        this.baseRadius = baseRadii[ringIndex] || (100 + ringIndex * 90);
-        
-        // Angular velocity (Kepler's Law simulation: inner rings rotate faster!)
-        this.speed = (0.003 + (totalRings - ringIndex) * 0.002) * (Math.random() * 0.3 + 0.85);
-        
-        // Base properties
-        this.radius = Math.random() * 1.2 + 0.8; // 0.8px to 2px particles
-        this.baseAlpha = Math.random() * 0.4 + 0.35; // 0.35 to 0.75 base opacity
-        
-        // Define colors based on the ring index matching antigravity.google theme
-        const colors = [
-          'rgba(255, 255, 255, alpha)',      // Inner Ring: Glowing white/silver
-          'rgba(113, 137, 255, alpha)',      // Middle Ring: Soft electric blue
-          'rgba(48, 116, 249, alpha)'        // Outer Ring: Deep cobalt blue
-        ];
-        this.color = colors[ringIndex % colors.length];
-        
-        // Random offset for organic 3D wave morphing
-        this.wavePhase = Math.random() * Math.PI * 2;
-      }
-
-      draw() {
-        // 1. Organic ripple morphing: Sine wave distortion of base radius over time
-        const wave = Math.sin(this.angle * 3 + time * 1.2 + this.wavePhase) * (this.baseRadius * 0.06);
-        const r = this.baseRadius + wave;
-
-        // 2. Base 3D coordinates in orbital plane (X, Y in orbit, Z as slight waving)
-        const x = r * Math.cos(this.angle);
-        const y = r * Math.sin(this.angle);
-        const z = Math.sin(this.angle * 2.5 + time * 0.8) * (this.baseRadius * 0.08);
-
-        // 3. 3D Rotations (Tilt the orbits in space for 3D depth)
-        // Tilt around X-axis (Pitch = 60 degrees) and Y-axis (Yaw = 18 degrees)
-        const cosPitch = Math.cos(1.05); // 60 degrees
-        const sinPitch = Math.sin(1.05);
-        const cosYaw = Math.cos(0.31);   // 18 degrees
-        const sinYaw = Math.sin(0.31);
-
-        // Apply pitch (rotation around X)
-        let x1 = x;
-        let y1 = y * cosPitch - z * sinPitch;
-        let z1 = y * sinPitch + z * cosPitch;
-
-        // Apply yaw (rotation around Y)
-        let x2 = x1 * cosYaw - z1 * sinYaw;
-        let y2 = y1;
-        let z2 = x1 * sinYaw + z1 * cosYaw;
-
-        // 4. Perspective Projection
-        const focalLength = 550;
-        const scale = focalLength / (focalLength + z2);
-        
-        let screenX = centerX + x2 * scale;
-        let screenY = centerY + y2 * scale;
-
-        // 5. Gravitational Warp Interaction (Lens distortion around cursor)
-        if (mouse.active && mouse.x !== null && mouse.y !== null) {
-          const dx = screenX - mouse.x;
-          const dy = screenY - mouse.y;
-          const distance = Math.hypot(dx, dy);
-
-          if (distance < mouse.radius) {
-            // Gravitational distortion force: stronger when closer
-            const force = (mouse.radius - distance) / mouse.radius;
-            const pushAngle = Math.atan2(dy, dx);
-            
-            // Push particles outward slightly to warp the rings around the cursor,
-            // simulating a gravitational lens distortion
-            const warpDist = force * 40 * scale;
-            screenX += Math.cos(pushAngle) * warpDist;
-            screenY += Math.sin(pushAngle) * warpDist;
-          }
-        }
-
-        // 6. Draw projected particle with depth shading
-        // Deeper particles (positive z2) are fainter, closer particles (negative z2) are brighter
-        const depthAlpha = (1.1 - (z2 / this.baseRadius)) * 0.5 * this.baseAlpha;
-        const alpha = Math.max(0.1, Math.min(0.9, depthAlpha));
-
-        ctx.beginPath();
-        // Particle size scales with perspective depth
-        ctx.arc(screenX, screenY, this.radius * scale, 0, Math.PI * 2);
-        ctx.fillStyle = this.color.replace('alpha', alpha.toFixed(2));
-        ctx.fill();
-      }
-
-      update() {
-        // Rotate along the orbit
-        this.angle += this.speed;
-        if (this.angle > Math.PI * 2) this.angle -= Math.PI * 2;
-      }
-    }
-
-    // Initialize concentric orbits
-    const initParticles = () => {
-      particles = [];
-      const totalRings = 3;
-      
-      // Particle densities per ring
-      const ringDensities = [150, 250, 350];
-
-      for (let ringIndex = 0; ringIndex < totalRings; ringIndex++) {
-        const count = ringDensities[ringIndex];
-        for (let i = 0; i < count; i++) {
-          // Distribute angles evenly with a small random jitter for natural organic dispersion
-          const baseAngle = (i / count) * Math.PI * 2;
-          const jitter = (Math.random() - 0.5) * (Math.PI * 2 / count) * 0.4;
-          particles.push(new Particle(baseAngle + jitter, ringIndex, totalRings));
-        }
-      }
-    };
-
-    // Main animation loop
-    const animate = () => {
-      // Clean clear for crisp particles
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      
-      time += 0.015; // Increment time for orbit animations
-
-      particles.forEach(p => {
-        p.update();
-        p.draw();
-      });
-
-      animationFrameId = requestAnimationFrame(animate);
-    };
-
-    // Track mouse coordinates on hero section
-    heroSection.addEventListener('mousemove', (e) => {
-      const rect = canvas.getBoundingClientRect();
-      mouse.x = e.clientX - rect.left;
-      mouse.y = e.clientY - rect.top;
-      mouse.active = true;
-    });
-
-    heroSection.addEventListener('mouseenter', () => {
-      mouse.active = true;
-    });
-
-    heroSection.addEventListener('mouseleave', () => {
-      mouse.active = false;
-      mouse.x = null;
-      mouse.y = null;
-    });
-
-    // Handle window resizing
-    let resizeTimeout;
-    window.addEventListener('resize', () => {
-      clearTimeout(resizeTimeout);
-      resizeTimeout = setTimeout(() => {
-        resizeCanvas();
-      }, 150);
-    });
-
-    // Start
-    resizeCanvas();
-    animate();
-  };
-
-  initHeroParticles();
 
 });
